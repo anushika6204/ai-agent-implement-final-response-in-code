@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ai-agent-final-response-studio
+    runtime: python
+    plan: free
+    buildCommand: pip install -e ".[test]"
+    startCommand: gunicorn implement_final_response_in_code.web:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60
+    healthCheckPath: /health
+    autoDeploy: true
