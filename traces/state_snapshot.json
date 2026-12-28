@@ -1,0 +1,12 @@
+{
+  "correlation_id": "corr-demo-001",
+  "audience": "customer",
+  "state_version": 1,
+  "claim_count": 2,
+  "evidence_count": 2,
+  "tool_calls": 2,
+  "steps": 4,
+  "estimated_cost": 0.002,
+  "elapsed_ms": 45,
+  "private_values": "[REDACTED]"
+}

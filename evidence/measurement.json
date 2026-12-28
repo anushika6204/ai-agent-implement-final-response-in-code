@@ -1,0 +1,10 @@
+{
+  "fixture": "synthetic deterministic demo",
+  "tool_calls": 2,
+  "steps": 4,
+  "estimated_cost": 0.002,
+  "elapsed_ms": 45,
+  "accepted_claims": 2,
+  "status": "complete",
+  "note": "Illustrative fixture metrics, not a live latency benchmark."
+}

@@ -1,0 +1,17 @@
+{
+  "correlation_id": "corr-demo-001",
+  "status": "complete",
+  "answer": "ticket_status: in_progress; resolution_eta: within_2_business_days",
+  "evidence_ids": [
+    "tool-result-1",
+    "tool-result-2"
+  ],
+  "unresolved_fields": [],
+  "metrics": {
+    "tool_calls": 2,
+    "steps": 4,
+    "elapsed_ms": 45,
+    "estimated_cost": 0.002,
+    "accepted_claims": 2
+  }
+}
